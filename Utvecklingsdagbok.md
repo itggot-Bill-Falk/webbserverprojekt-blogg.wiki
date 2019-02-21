@@ -13,3 +13,14 @@ Till en början funkade inte github vilket tog ett litet tag att fixa. Servrarna
 * Nästa gång
 
 Jag kommer fortsätta med arbetet. I och med att vi precis började har jag ingen direkt plan på vad som skal göras när och jag kommer därför ta det som det kommer
+
+# 02/21/19
+
+* Vad har jag gjort
+Jag har designad fram en huvudsida där man kan se diverse blogginlägg samt vem som har skrivit dem och vem som har gjort bloggen.
+
+* Problem
+Hade problem med lite felstavningar här och där vilket gjorde att programmet slutade fungera titt som tätt.
+
+* Nästa gång
+Fortsätta med projektet och huvudsidan samt lägga till et inloggningssystem.
