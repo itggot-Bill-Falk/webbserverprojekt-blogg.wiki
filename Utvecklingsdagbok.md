@@ -24,3 +24,15 @@ Hade problem med lite felstavningar här och där vilket gjorde att programmet s
 
 * Nästa gång
 Fortsätta med projektet och huvudsidan samt lägga till et inloggningssystem.
+
+
+#03/07/19
+
+* Vad har jag gjort?
+Jag har gjort inlogg samt registrering 
+
+* Problem
+Verkar som att bcrypt har slutat funka så får inget att funka som de ska just nu.
+
+* Nästa gång
+Lösa problemet med bcrypt och fortsätta
