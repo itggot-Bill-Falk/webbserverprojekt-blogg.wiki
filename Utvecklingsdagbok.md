@@ -35,4 +35,14 @@ Jag har gjort inlogg samt registrering
 Verkar som att bcrypt har slutat funka så får inget att funka som de ska just nu.
 
 * Nästa gång
-Lösa problemet med bcrypt och fortsätta
+Lösa problemet med bcrypt och 
+
+#14/03/19
+* Vad har jag gjort
+Jag har gjort så att man får unika möjligheter när man är inloggad samt gjort så att man kan posta, visa posts samt individuella posts
+
+* Problem
+Jag har inte lyckat göra så att det går att lägga till bilder
+
+* Nästa gång
+Slutprojekt :)
